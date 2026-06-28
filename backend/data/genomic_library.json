@@ -1,0 +1,58 @@
+[
+  {
+    "id": "blaOXA-51",
+    "name": "blaOXA-51-like",
+    "group": "Marcador de Especie",
+    "signatures": ["TAATGCTTTGATCG", "GATCGATTAAGCCA"],
+    "weight": 0,
+    "advice": "Presencia confirmada de Acinetobacter baumannii (marcador intrínseco)."
+  },
+  {
+    "id": "blaOXA-23",
+    "name": "blaOXA-23",
+    "group": "Carbapenemasa Clase D",
+    "signatures": ["ATGAATAAATATTTC", "ISAba1"],
+    "weight": 45,
+    "advice": "Resistencia a carbapenémicos (OXA-23). Sugerencia: Sulbactam-Durlobactam o Cefiderocol."
+  },
+  {
+    "id": "blaNDM-1",
+    "name": "blaNDM-1",
+    "group": "Carbapenemasa Clase B (MBL)",
+    "signatures": ["ATGGAATTGCCCAAT", "ISAba125"],
+    "weight": 60,
+    "advice": "Resistencia extrema. Metalobetalactamasa NDM-1 detectada. Evitar carbapenémicos tradicionales."
+  },
+  {
+    "id": "mcr-1",
+    "name": "mcr-1",
+    "group": "Resistencia a Polimixinas",
+    "signatures": ["TACCAGATTATCGGT", "ATGATGCAGCATACT"],
+    "weight": 85,
+    "advice": "ALERTA CRÍTICA: Resistencia a Colistina mediada por mcr-1. Riesgo de pan-resistencia."
+  },
+  {
+    "id": "ompA",
+    "name": "ompA",
+    "group": "Factor de Virulencia",
+    "signatures": ["GCTGGTGTTAGTTAC", "AACTACCGTGGTTCG"],
+    "weight": 15,
+    "advice": "Proteína OmpA detectada (Adhesión/Biofilm). Mayor agresividad clínica y persistencia ambiental."
+  },
+  {
+    "id": "epsA",
+    "name": "epsA",
+    "group": "Factor de Virulencia (Cápsula)",
+    "signatures": ["TTGAAACGTAAACTC", "CGTTACGAAATGAAA"],
+    "weight": 10,
+    "advice": "Gen epsA detectado (Síntesis de Cápsula). Mayor evasión del sistema inmune."
+  },
+  {
+    "id": "ISAba1",
+    "name": "ISAba1",
+    "group": "Elemento de Inserción",
+    "signatures": ["TATTCAACATTTGGT"],
+    "weight": 5,
+    "advice": "Secuencia de inserción ISAba1 detectada. Actúa como promotor fuerte para genes de resistencia cercanos."
+  }
+]

@@ -1,0 +1,16 @@
+# Backend Dependencies
+fastapi
+uvicorn
+sqlmodel
+requests
+python-dotenv
+python-multipart
+biopython
+
+# Frontend Dependencies
+streamlit
+pandas
+numpy
+stmol
+py3Dmol
+fpdf2
